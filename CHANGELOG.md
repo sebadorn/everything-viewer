@@ -5,21 +5,21 @@
 
 * **chore:** move from `npm` to `pnpm`
 * **chore:** update dependencies
-	* `@babylonjs/core@9.35.0`
-	* `@babylonjs/loaders@9.35.0`
-	* `@babylonjs/materials@9.35.0`
-	* `@babylonjs/viewer@9.35.0`
+	* `@babylonjs/core@9.40.0`
+	* `@babylonjs/loaders@9.40.0`
+	* `@babylonjs/materials@9.40.0`
+	* `@babylonjs/viewer@9.40.0`
 	* `@kenjiuno/msgreader@1.29.0`
 	* `css-loader@7.1.5`
 	* `file-type@22.3.0`
-	* `highlight.js@11.12.0`
+	* `highlight.js@11.13.0`
 	* `jszip@3.10.2`
-	* `mailparser@3.14.2`
+	* `mailparser@3.15.5`
 	* `parse-torrent@11.0.24`
-	* `sass@1.108.1`
-	* `sass-loader@17.1.0`
-	* `webpack@5.112.2`
-	* `webpack-cli@7.3.1`
+	* `sass@1.109.0`
+	* `sass-loader@17.1.1`
+	* `webpack@5.113.0`
+	* `webpack-cli@7.3.3`
 
 
 ## Build 2026-07-12
