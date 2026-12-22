@@ -11,14 +11,14 @@
 	* `@babylonjs/viewer@9.40.0`
 	* `@kenjiuno/msgreader@1.29.0`
 	* `css-loader@7.1.5`
-	* `file-type@22.3.0`
+	* `file-type@22.4.0`
 	* `highlight.js@11.13.0`
 	* `jszip@3.10.2`
-	* `mailparser@3.15.5`
+	* `mailparser@3.15.7`
 	* `parse-torrent@11.0.24`
-	* `sass@1.109.0`
-	* `sass-loader@17.1.1`
-	* `webpack@5.113.0`
+	* `sass@2.2.0`
+	* `sass-loader@17.2.0`
+	* `webpack@5.114.2`
 	* `webpack-cli@7.3.3`
 
 
