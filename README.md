@@ -81,7 +81,7 @@ Runs locally in the browser, no files are uploaded to any server. Modules are lo
 ## Setup
 
 ```sh
-npm install
+pnpm i
 ```
 
 
@@ -89,7 +89,7 @@ npm install
 
 ```sh
 # Build in development mode
-npx webpack --mode development
+pnpm webpack --mode development
 # Change to output directory
 cd dist
 # Run a local webserver on http://localhost:8000
@@ -100,5 +100,11 @@ python3 -m http.server
 ## How to build
 
 ```sh
-npx webpack --mode production
+pnpm webpack --mode production
 ```
+
+
+## AI disclaimer
+
+I do **not** use AI for this project.  
+However some of the dependencies do.

@@ -325,6 +325,12 @@ export const FileHandler = {
 				type = 'image/png';
 				break;
 
+			case '3db8f396':
+				// Usually the type is "application/octet-stream", we just
+				// change it to x-mcuboot for detection by the plugin.
+				type = 'application/x-mcuboot';
+				break;
+
 			case 'ffd8ffe0':
 			case 'ffd8ffe1':
 			case 'ffd8ffe2':

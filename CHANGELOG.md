@@ -1,6 +1,28 @@
 # Changelog
 
 
+## Build 2026-12-22
+
+* **chore:** move from `npm` to `pnpm`
+* **chore:** update dependencies
+	* `@babylonjs/core@9.40.0`
+	* `@babylonjs/loaders@9.40.0`
+	* `@babylonjs/materials@9.40.0`
+	* `@babylonjs/viewer@9.40.0`
+	* `@kenjiuno/msgreader@1.29.0`
+	* `css-loader@7.1.5`
+	* `file-type@22.4.0`
+	* `highlight.js@11.13.0`
+	* `jszip@3.10.2`
+	* `mailparser@3.15.7`
+	* `parse-torrent@11.0.24`
+	* `sass@2.2.0`
+	* `sass-loader@17.2.0`
+	* `webpack@5.114.2`
+	* `webpack-cli@7.3.3`
+* **feat(mcuboot):** show info of MCUBoot image files
+
+
 ## Build 2026-07-12
 
 * **chore:** add dependencies

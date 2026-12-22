@@ -318,8 +318,8 @@ export const UI = {
 			options.omitDecimalZero = true;
 		}
 
-		const unitsBinary = ['KiB', 'MiB', 'GiB', 'TiB', 'PiB'];
-		const unitsDecimal = ['kB', 'MB', 'GB', 'TB', 'PB'];
+		const unitsBinary = ['KiB', 'MiB', 'GiB', 'TiB', 'PiB', 'EiB', 'ZiB', 'YiB'];
+		const unitsDecimal = ['kB', 'MB', 'GB', 'TB', 'PB', 'EB', 'ZB', 'YB'];
 
 		let step = options.useBinary ? 1024 : 1000;
 		let units = options.useBinary ? unitsBinary : unitsDecimal;
