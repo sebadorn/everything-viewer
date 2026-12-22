@@ -1,7 +1,7 @@
 # Changelog
 
 
-## Build 202x-xx-xx
+## Build 2026-12-22
 
 * **chore:** move from `npm` to `pnpm`
 * **chore:** update dependencies
@@ -20,6 +20,7 @@
 	* `sass-loader@17.2.0`
 	* `webpack@5.114.2`
 	* `webpack-cli@7.3.3`
+* **feat(mcuboot):** show info of MCUBoot image files
 
 
 ## Build 2026-07-12
