@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunkeverything_viewer)?self.webpackChunkeverything_viewer:self.webpackChunkeverything_viewer=[]).push([[8363],{68363(e,s,i){i.d(s,{KHR_mesh_quantization:()=>t});const n="KHR_mesh_quantization";class t{constructor(e){this.name=n,this.enabled=e.isExtensionUsed(n)}dispose(){}}}}]);

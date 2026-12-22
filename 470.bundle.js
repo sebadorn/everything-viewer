@@ -1,1 +1,1 @@
-"use strict";(self.webpackChunkeverything_viewer=self.webpackChunkeverything_viewer||[]).push([[470],{18643(e,s,r){r.d(s,{Model3DParser:()=>c});var t=r(62845);class c extends t.V{constructor(e){super(e),this.ext="."+e.ext}}}}]);
+"use strict";(Array.isArray(self.webpackChunkeverything_viewer)?self.webpackChunkeverything_viewer:self.webpackChunkeverything_viewer=[]).push([[470],{18643(e,r,s){s.d(r,{Model3DParser:()=>i});var t=s(62845);class i extends t.V{constructor(e){super(e),this.ext="."+e.ext}}}}]);
