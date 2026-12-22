@@ -25,6 +25,10 @@ Runs locally in the browser, no files are uploaded to any server. Modules are lo
 * Show the default audio element to play formats supported by the browser.
 * Support Midi files (`.mid`) using Tone.js and a custom player UI.
 
+### 💽 Firmware
+
+* Show meta data of MCUBoot images.
+
 ### 🎨 Image
 
 * Shows an image if the browser supports the format.
