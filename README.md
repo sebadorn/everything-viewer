@@ -102,3 +102,9 @@ python3 -m http.server
 ```sh
 pnpm webpack --mode production
 ```
+
+
+## AI disclaimer
+
+I do **not** use AI for this project.  
+However some of the dependencies do.

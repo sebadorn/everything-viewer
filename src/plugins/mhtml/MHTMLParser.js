@@ -1,5 +1,5 @@
 import { DocumentUtils } from '../../DocumentUtils.js';
-import { Utils } from '../../Utils.js';
+import { getValueForKey } from '../../utils.js';
 import { BaseParser } from '../BaseParser.js';
 
 
@@ -25,7 +25,7 @@ export class MHTMLParser extends BaseParser {
 	 * @returns {*}
 	 */
 	_parseBodySection( meta, body ) {
-		let encoding = Utils.getValueForKey( meta, 'Content-Transfer-Encoding' );
+		let encoding = getValueForKey( meta, 'Content-Transfer-Encoding' );
 
 		if( typeof encoding !== 'string' ) {
 			return body;
@@ -148,10 +148,10 @@ export class MHTMLParser extends BaseParser {
 			}
 
 			if( i > 1 ) {
-				const location = Utils.getValueForKey( entry.meta, 'Content-Location' );
+				const location = getValueForKey( entry.meta, 'Content-Location' );
 
 				if( location ) {
-					const contentType = Utils.getValueForKey( entry.meta, 'Content-Type' );
+					const contentType = getValueForKey( entry.meta, 'Content-Type' );
 					const blobData = new Blob( [entry.body], contentType ? { type: contentType } : null );
 
 					entry.blob = URL.createObjectURL( blobData );
